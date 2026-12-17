@@ -1,17 +1,20 @@
-IT & Technical Support Glossary (個人用IT用語ノート)
+## **IT & Technical Support Glossary (個人用IT用語ノート)**
 
 
-📌 Overview / 学習の目的
+## **📌 Overview / 学習の目的**
 
 To build a solid foundation in APIs, Linux/CLI, databases, and cloud infrastructure from a technical support and automation engineering perspective, I compiled this personal glossary translating core terminology into plain English and intuitive Japanese analogies.
 This repository serves as a structured reference guide to bridge my background in Linux/Python system troubleshooting with modern SaaS, cloud, and developer support environments.
 テクニカルサポートおよび自動化エンジニアの視点から、API、Linux/CLI、データベース、クラウドインフラの基礎を固めるため、現場でよく使われる重要用語を平易な英語と直感的な日本語のイメージで整理しました。これまでのLinux・Pythonを用いたシステム解析の経験を、モダンなSaaSやクラウド環境の運用・サポートへ繋げるための学習ノートです。
 • Focus Areas: APIs & Web Protocols (REST, JSON, Webhook) / Linux & CLI (Bash, Environment Variables) / Databases (SQL, Relational DB) / Cloud & Deployment (Docker, SLA)
 
-📂 Core Terminology / 基本用語一覧
+<br>
 
 
-1. Development & Version Control / 開発・管理の基本
+## **📂 Core Terminology / 基本用語一覧**
+
+
+**1. Development & Version Control / 開発・管理の基本**
 
 • Repository (git / GitHub)
 	• A dedicated project folder in the cloud that stores source code, configuration files, and documentation (README.md), along with its complete change history.
@@ -21,9 +24,16 @@ This repository serves as a structured reference guide to bridge my background i
 	• 「誰が・いつ・どこを変えたか」を記録し、いつでも過去の状態に戻せるコードの履歴管理ツール。
 • README.md (Markdown)
 	• The front-page manual of a repository written in Markdown format, explaining the project's purpose, structure, and usage instructions.
-	• リポジトリの表紙になる説明書（いま表示されているこのページ）。
+	• リポジトリの表紙になる説明書（いま表示されているこのページ）。  
+<br>
 
-2. Interfaces & Data Formats / 操作画面とデータの形
+
+
+
+	
+
+
+**2. Interfaces & Data Formats / 操作画面とデータの形**
 
 • CLI (Command Line Interface)
 	• Operating a computer or tool by typing text commands into a terminal (bash, zsh) rather than clicking icons in a graphical interface (GUI).
