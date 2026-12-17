@@ -2,7 +2,7 @@ IT & Technical Support Glossary (Personal Notes)
 
 A personal reference guide covering core terminology in APIs, Linux/CLI, Databases, and Cloud Infrastructure.
 
-1. Development & Collaboration (開発・管理の基本)
+**1. Development & Collaboration (開発・管理の基本)**
 
 • Repository (リポジトリ): A dedicated project folder in the cloud (e.g., on GitHub) that stores code, configuration files, and documentation (README.md), along with its change history. (クラウド上のプロジェクト専用フォルダ)
 • Git (ギット): A version control tool that records who changed what and when in your code, allowing you to safely revert mistakes. (コードの変更履歴を記録するタイムマシン)
