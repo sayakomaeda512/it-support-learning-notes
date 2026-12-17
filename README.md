@@ -1,13 +1,15 @@
-📚 IT & Technical Support Glossary (個人用IT用語ノート)
+**📚 IT & Technical Support Glossary (個人用IT用語ノート)**
 
 
-📌 Overview / まとめの目的
+**📌 Overview / まとめの目的**
 
 To strengthen my foundation in cloud infrastructure, APIs, databases, and technical support operations, I compiled this personal glossary translating core engineering terminology into plain English and everyday Japanese analogies.
 クラウドインフラ、API、データベース、テクニカルサポート業務の基礎を固めるため、現場でよく使われる重要用語を「直感的なイメージ」と「日英バイリンガル解説」で整理した個人用学習ノートです。
 • Focus Areas: API & Web Protocols / Linux & CLI / Databases (SQL) / Cloud & DevOps
 
-📂 Category 1: Development & Collaboration / 開発・管理の基本
+
+
+**📂 Category 1: Development & Collaboration / 開発・管理の基本**
 
 • Repository (リポジトリ)
 	• A dedicated project folder in the cloud (e.g., on GitHub) that stores code, configuration files, and documentation (README.md), along with its change history.
